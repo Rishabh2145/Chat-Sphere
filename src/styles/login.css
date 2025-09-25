@@ -1,0 +1,66 @@
+.login-main {
+  height: 80vh;
+  width: 70%;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  border-radius: 30px;
+  background: rgba(0, 0, 0, 0.35);
+}
+.login-main .cover,
+.login-main .logs {
+  flex: 1;
+}
+.login-main .cover {
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  border-radius: 30px;
+}
+.login-main .logs {
+  display: flex;
+  height: 80%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  font-size: 64px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+.login-main .logs .cred {
+  display: flex;
+  margin-top: 20px;
+  flex-direction: column;
+  gap: 20px;
+}
+.login-main .logs .cred input {
+  height: 40px;
+  width: 300px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.login-main .logs button {
+  height: 50px;
+  width: 200px;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  font-family: "Times New Roman", Times, serif;
+  cursor: pointer;
+}
+.login-main .logs button:hover {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/*# sourceMappingURL=login.css.map */

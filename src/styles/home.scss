@@ -1,0 +1,136 @@
+body {
+    background-color: #4834d4;
+    background-image: linear-gradient(315deg, #4834d4 0%, #0c0c0c 74%);
+    color: white;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+
+    .home {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.navbar {
+    width: 70%;
+    margin: 20px;
+    height: 80px;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+
+    .logo,
+    .middle,
+    .user {
+        flex: 1;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        padding-left: 20px;
+        gap: 20px;
+        font-size: 28px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: bold;
+
+        .animeLogo {
+            height: 60px;
+        }
+    }
+
+    .middle {
+        display: flex;
+        flex-direction: column;
+
+        .btn {
+            height: 50px;
+            width: 150px;
+            border: none;
+            border-radius: 15px;
+            color: white;
+            font-size: 16px;
+            background-color: transparent;
+            cursor: pointer;
+        }
+    }
+
+    .user {
+        display: flex;
+        padding-right: 30px;
+        justify-content: end;
+        gap: 20px;
+
+        button {
+            height: 50px;
+            width: 120px;
+            border: none;
+            border-radius: 15px;
+            color: white;
+            font-size: 16px;
+            background-color: rgba(255, 255, 255, 0.1);
+            cursor: pointer;
+
+        }
+
+        .login {
+            background-color: transparent;
+            width: 80px;
+        }
+    }
+}
+
+.main-home {
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    // align-items: center;
+    justify-content: center;
+
+    .sphere,
+    .content {
+        flex: 1;
+    }
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        height: calc(100%);
+        justify-content: center;
+
+        .c1 {
+            font-size: 64px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            margin: 0;
+        }
+
+        .c2 {
+            font-size: 18px;
+        }
+
+
+        button {
+            height: 60px;
+            width: 200px;
+            color: white;
+            border: none;
+            background-color: rgba(255, 255, 255, 0.2);
+            font-size: 16px;
+            border-radius: 20px;
+            margin: 20px;
+            cursor: pointer;
+        }
+    }
+
+    .sphere {
+        margin-top: 50px;
+        height: 95%;
+    }
+}
