@@ -1,0 +1,86 @@
+.register-container {
+  display: flex; /* This is key: it places the two sections side-by-side */
+  min-height: 75vh; /* Make the container fill the whole screen height */
+  width: 75%;
+  background-color: rgba(0, 0, 0, 0.74);
+  border-radius: 25px;
+}
+
+.register-info {
+  flex-basis: 50%;
+  background: linear-gradient(to right, #6a11cb, #c325fc);
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  clip-path: polygon(0 0, 100% 0, 80% 100%, 0% 100%);
+  border-radius: 20px 0 0 20px;
+}
+
+.register-info h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.cred {
+  flex-basis: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.cred h2 {
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.inputBox {
+  width: 80%;
+  max-width: 400px;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.inputBox span {
+  display: block;
+  margin-bottom: 5px;
+  color: white;
+  font-weight: bold;
+}
+
+.inputBox input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: transparent;
+  color: white;
+}
+
+.cred .regButton {
+  width: 80%;
+  max-width: 400px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2575fc;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cred .regButton:hover {
+  background-color: #6a11cb;
+}
+
+/*# sourceMappingURL=signup.css.map */

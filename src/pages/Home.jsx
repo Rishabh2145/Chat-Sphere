@@ -27,7 +27,7 @@ const Home = () => {
                     <button className="login" onClick={() => router.push('/Login')}>
                         Login
                     </button>
-                    <button>
+                    <button onClick={() => router.push('/SignUp')}>
                         Sign Up
                     </button>
                 </div>
